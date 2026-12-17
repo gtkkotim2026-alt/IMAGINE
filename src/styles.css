@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+  --color-bg: #070708;
+  --color-surface: #161618;
+  --color-surface-2: #232328;
+  --color-fg: #f4f1ea;
+  --color-muted: #a09eaa;
+  --color-line: #34343a;
+  --color-signal: #ff4d4d;
+  --color-chip: #2a2a30;
+  --radius-sheet: 1.75rem;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  a,
+  button,
+  label {
+    touch-action: manipulation;
+  }
+}
+
+@layer components {
+  .media-frame {
+    max-height: min(46vh, 640px);
+  }
+
+  .grid-pad {
+    padding-bottom: 18rem;
+  }
+
+  .sheet-safe {
+    padding-bottom: calc(0.75rem + env(safe-area-inset-bottom));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
