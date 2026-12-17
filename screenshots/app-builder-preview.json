@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Kilau",
+      "hasCanvas": false,
+      "bodyTextLen": 48,
+      "bodyTextHash": "0ca56d111a8297b7786c3586afcdd4b0f2d708ff0791148bf946eba3f0fa6ec4",
+      "bodyTextPrefix": "GALERI Kilau 5 galeri Buat Galeri baru 1 1 1 1 1",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Kilau",
+      "hasCanvas": false,
+      "bodyTextLen": 48,
+      "bodyTextHash": "0ca56d111a8297b7786c3586afcdd4b0f2d708ff0791148bf946eba3f0fa6ec4",
+      "bodyTextPrefix": "GALERI Kilau 5 galeri Buat Galeri baru 1 1 1 1 1",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
